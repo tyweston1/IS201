@@ -1,0 +1,130 @@
+
+/* General page styling */
+body {
+    background-color: #eee9df;
+    color: #333333;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    line-height: 1.7;
+}
+
+/* Navigation */
+.navigation {
+    background-color: #24382b;
+    padding: 20px;
+    text-align: center;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    margin: 10px 15px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.navigation a:hover {
+    color: #d4bd8b;
+}
+
+/* Header */
+.header {
+    background-color: #344e3c;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.header h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    margin: 0;
+}
+
+/* Content sections */
+.content {
+    background-color: white;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+/* Headings */
+h2 {
+    color: #24382b;
+    font-family: Georgia, serif;
+}
+
+/* Chess image */
+.chess-image {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Nested lists */
+ol li {
+    margin-bottom: 12px;
+}
+
+ul li {
+    margin-bottom: 5px;
+}
+
+/* YouTube video */
+.video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 8px;
+}
+
+/* Chess game section */
+.game-section {
+    background-color: #24382b;
+    color: white;
+    text-align: center;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.game-section h2 {
+    color: white;
+}
+
+/* Play Chess button */
+.button {
+    display: inline-block;
+    background-color: #d4bd8b;
+    color: #24382b;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background-color: #ffffff;
+}
+
+/* Footer */
+.footer {
+    background-color: #24382b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.footer a {
+    color: white;
+}
+
+/* Smooth anchor scrolling */
+html {
+    scroll-behavior: smooth;
+}
